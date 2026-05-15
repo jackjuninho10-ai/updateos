@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UpdateOS Alpha 0.1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="badge">ALPHA 0.1</p>
+        <h1>UpdateOS</h1>
+        <p class="subtitle">Dados brutos do sistema no navegador</p>
+      </div>
+      <button id="refreshBtn" class="refresh-btn">Atualizar</button>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>Sistema</h2>
+          <span class="chip">Bruto</span>
+        </div>
+
+        <div class="meta">
+          <span>Plataforma</span>
+          <strong id="platformText">—</strong>
+        </div>
+
+        <div class="meta">
+          <span>Arquitetura</span>
+          <strong id="architectureText">—</strong>
+        </div>
+
+        <div class="meta">
+          <span>Modelo</span>
+          <strong id="modelText">—</strong>
+        </div>
+
+        <div class="meta stack">
+          <span>User Agent</span>
+          <strong id="uaText">—</strong>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>CPU</h2>
+          <span class="chip">Limitado pelo navegador</span>
+        </div>
+
+        <div class="meta">
+          <span>Cores lógicos</span>
+          <strong id="coresText">—</strong>
+        </div>
+
+        <div class="meta">
+          <span>Nome da CPU</span>
+          <strong id="cpuNameText">Indisponível no navegador</strong>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>RAM</h2>
+          <span class="chip">Estimativa / JS</span>
+        </div>
+
+        <div class="meta">
+          <span>Total do aparelho</span>
+          <strong id="ramTotalText">—</strong>
+        </div>
+
+        <div class="meta">
+          <span>Heap JS usado</span>
+          <strong id="ramUsedText">—</strong>
+        </div>
+
+        <div class="meta">
+          <span>Heap JS limite</span>
+          <strong id="ramLimitText">—</strong>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>GPU</h2>
+          <span class="chip">WebGL</span>
+        </div>
+
+        <div class="meta stack">
+          <span>Renderer</span>
+          <strong id="gpuNameText">—</strong>
+        </div>
+
+        <div class="meta stack">
+          <span>Vendor</span>
+          <strong id="gpuVendorText">—</strong>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Bateria</h2>
+          <span class="chip" id="batteryState">—</span>
+        </div>
+
+        <div class="meta">
+          <span>Nível</span>
+          <strong id="batteryLevel">—</strong>
+        </div>
+
+        <div class="meta">
+          <span>Carregando</span>
+          <strong id="batteryCharging">—</strong>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>APIs disponíveis</h2>
+          <span class="chip">Status</span>
+        </div>
+
+        <div class="api-list" id="apiList"></div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span id="lastUpdate">Última atualização: --:--:--</span>
+      <span>Base Alpha 0.1</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
